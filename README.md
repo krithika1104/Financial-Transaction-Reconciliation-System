@@ -69,27 +69,27 @@ flowchart TD
 
 ### 1. Financial Reconciliation Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### 2. Reconciliation Overview
 
-![Reconciliation Overview](screenshots/overview.png)
+![Reconciliation Overview](overview.png)
 
 ### 3. Transaction Records and Discrepancy Analysis
 
-![Transaction Records](screenshots/transactions.png)
+![Transaction Records](transactions.png)
 
 ### 4. Duplicate Transaction Detection
 
-![Duplicate Detection](screenshots/duplicates.png)
+![Duplicate Detection](duplicates.png)
 
 ### 5. SQL Reconciliation Summary
 
-![SQL Summary](screenshots/sql_summary.png)
+![SQL Summary](sql_summary.png)
 
 ### 6. Excel Reconciliation Report
 
-![Excel Report](screenshots/excel_report.png)
+![Excel Report](excel_report.png)
 
 ## Sample Reconciliation Results
 
